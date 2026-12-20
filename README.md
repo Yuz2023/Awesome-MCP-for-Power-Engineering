@@ -155,6 +155,7 @@ These projects support power-engineering workflows but are not all power-domain-
 | Siemens TIA Portal | [feelautom/tia-copilot-genai-bridge](https://github.com/feelautom/tia-copilot-genai-bridge) | Community · feelautom | Available | Commercial; public blueprint with proprietary driver | Source-inspected; proprietary core not validated |
 | Siemens WinCC Unified | [vogler75/winccua-mcp-server](https://github.com/vogler75/winccua-mcp-server) | Community | Unassessed | Source available; WinCC Unified required | Source-inspected |
 | B&R Automation Studio | [AndrewMusser/br-automation-mcp](https://github.com/AndrewMusser/br-automation-mcp) | Community | Unassessed | Source available; Automation Studio required | Source-inspected |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | - |
 
 ### Multiphysics / CAE / FEA
 
